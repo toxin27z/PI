@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BACKGROUND E SUPERFÍCIE -->
+    <color name="color_background">#0F1121</color>      <!-- Fundo escuro principal -->
+    <color name="color_surface">#1C1E2E</color>        <!-- Cards e containers -->
+    <color name="color_surface_variant">#252738</color>
+
+    <!-- TEXTO -->
+    <color name="color_text_primary">#FFFFFF</color>
+    <color name="color_text_secondary">#C7C7D1</color>
+
+    <!-- AÇÃO / DESTAQUE -->
+    <color name="color_primary">#8C45FF</color>        <!-- Roxo principal -->
+    <color name="color_primary_dark">#6A1BFF</color>
+    <color name="color_primary_light">#B06CFF</color>
+
+    <!-- GRADIENTE DO BANNER -->
+    <color name="gradient_start">#FF4F81</color>       <!-- Rosa -->
+    <color name="gradient_end">#8C45FF</color>         <!-- Roxo -->
+
+    <!-- BORDAS E LINHAS -->
+    <color name="color_border_blue">#4A5AFF</color>
+
+    <!-- STATUS BAR -->
+    <color name="color_status_bar">#0C0D19</color>
+
+</resources>

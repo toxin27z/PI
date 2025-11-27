@@ -1,0 +1,18 @@
+<resources>
+
+    <!-- BOTÃO PRIMÁRIO PADRÃO -->
+    <style name="PrimaryButtonStyle" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:padding">12dp</item>
+        <item name="cornerRadius">50dp</item>
+    </style>
+
+    <!-- CARD PADRÃO COM BORDA LEVE -->
+    <style name="RoundedCard" parent="Widget.Material3.CardView.Filled">
+        <item name="android:background">@color/color_surface</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">6dp</item>
+    </style>
+
+</resources>
